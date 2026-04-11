@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500">
+  <rect width="600" height="500" fill="#d4d0c5"/>
+  <polygon points="300,100 480,350 120,350" fill="#b8b0a0" opacity="0.5"/>
+  <rect x="150" y="370" width="300" height="16" rx="4" fill="#b8b0a0" opacity="0.4"/>
+  <text x="300" y="440" font-family="system-ui" font-size="16" fill="#807a6a" text-anchor="middle" opacity="0.7">Photo placeholder</text>
+</svg>
